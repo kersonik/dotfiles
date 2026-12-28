@@ -55,7 +55,7 @@ ZSH_HIGHLIGHT_STYLES=(
 #  ALIASES & OVERRIDES
 # ==============================================================================
 alias clean='sys-clean'
-
+alias mc-teri='cd mc-s-terinkou-mojouu && ./start.sh'
 cd() {
     builtin cd "$@" && ls
 }
